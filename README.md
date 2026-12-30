@@ -1,5 +1,5 @@
 # 💫 About Me:
-i'm currently working in KIMBAL. in Smart metering project as a project coordinator
+I'm currently working in KIMBAL, in Smart Metering Project as a Sr. Project Coordinator
 
 
 ## 🌐 Socials:
